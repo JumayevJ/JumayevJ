@@ -17,4 +17,10 @@ I'm a first-year Cybersecurity student at New Uzbekistan University. I build web
 - [**Navbat**](https://github.com/JumayevJ/Navbat) — A Django and SQLite queue management app. Visitors scan a QR code to join a queue and track their position in a browser. Staff call and manage tickets from a dashboard.
 - [**Films**](https://github.com/JumayevJ/Films) — A Python Telegram bot prototype for searching and browsing a movie catalog. It uses JSON for storage and guides administrators through adding entries in chat.
 
+## Academic achievements
+
+- **STEM Olympiad** — Regional 1st place in Informatics and a regional 2nd-place award in 2023.
+- **Main Subject Olympiad (Informatics and IT)** — Regional 2nd place in 2023 and 2024, a regional award in 2025, and district 3rd place in 2024.
+- **Robo-Coding Olympiad** — Regional-stage participant in the Agency for Specialized Educational Institutions’ competition.
+
 **Internships** · Open to software engineering and backend development internships, including international opportunities.
